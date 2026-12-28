@@ -72,6 +72,13 @@ export default defineConfig({
 						{label: 'issue1', slug: 'guides/faq/issue1'}
 					],
 				},
+				{
+					label: 'Miscellaneous',
+					items: [
+						// Each item here is one entry in the navigation menu.
+						{label: 'Special thanks', slug: 'guides/special-thanks'}
+					],
+				},
 			],
 		}),
 	],
